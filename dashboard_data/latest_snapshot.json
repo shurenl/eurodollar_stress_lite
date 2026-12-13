@@ -71,18 +71,18 @@
       "api_key_present": false,
       "mode": "public_csv",
       "error": null,
-      "last_checked": "2026-12-12T12:02:46.124989"
+      "last_checked": "2026-12-13T09:51:39.591401"
     },
     "NYFed": {
       "available": true,
       "error": null,
-      "last_checked": "2026-12-12T12:02:46.451982"
+      "last_checked": "2026-12-13T09:51:39.988912"
     },
     "BIS": {
       "available": true,
       "mode": "auto",
       "error": null,
-      "last_checked": "2026-12-12T12:02:47.446713"
+      "last_checked": "2026-12-13T09:51:41.786675"
     },
     "Premium": {
       "enabled": false,
@@ -114,7 +114,7 @@
         }
       },
       "any_available": false,
-      "last_checked": "2026-12-12T12:02:47.446787"
+      "last_checked": "2026-12-13T09:51:41.786760"
     }
   },
   "indicator_values": {
