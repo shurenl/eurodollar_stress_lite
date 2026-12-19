@@ -1,17 +1,20 @@
 {
-  "current_score": 72.30439787061677,
+  "current_score": 43.523071676669296,
   "current_regime": {
-    "id": "tight",
-    "label": "Tight",
-    "color": "#e67e22",
-    "description": "Funding conditions are tightening.",
-    "min": 60,
-    "max": 75
+    "id": "easy",
+    "label": "Easy",
+    "color": "#27ae60",
+    "description": "Funding conditions remain supportive.",
+    "min": 30,
+    "max": 45
   },
-  "latest_date": "2026-12-16",
-  "change_5d": 16.45711429716279,
-  "change_20d": 14.50939009799415,
+  "latest_date": "2026-06-30",
+  "change_5d": -18.15642646417973,
+  "change_20d": -18.26386724344183,
   "available_indicators": [
+    "bis_usd_credit_yoy"
+  ],
+  "missing_indicators": [
     "sofr",
     "obfr",
     "sofr_obfr_spread",
@@ -21,68 +24,42 @@
     "sofrvol",
     "sofr30",
     "sofr180",
-    "sofr30_minus_sofr",
-    "bis_usd_credit_yoy"
+    "sofr30_minus_sofr"
   ],
-  "missing_indicators": [],
   "top_stress_contributors": [
     {
-      "id": "sofr",
-      "name": "SOFR",
-      "contribution": 0.4565217391304349,
-      "weight": 0.1521739130434783
-    },
-    {
-      "id": "obfr",
-      "name": "OBFR",
-      "contribution": 0.4565217391304349,
-      "weight": 0.1521739130434783
-    },
-    {
-      "id": "sofr_volatility_20d",
-      "name": "SOFR 20D Volatility",
-      "contribution": 0.26802400722381226,
-      "weight": 0.1521739130434783
+      "id": "bis_usd_credit_yoy",
+      "name": "BIS USD Credit YoY",
+      "contribution": -0.4317952215553802,
+      "weight": 1.0
     }
   ],
   "top_relief_contributors": [
     {
-      "id": "sofr30_minus_sofr",
-      "name": "30D Avg SOFR - SOFR",
-      "contribution": -0.22310492974916413,
-      "weight": 0.08695652173913045
-    },
-    {
-      "id": "sofrvol",
-      "name": "SOFR Volume",
-      "contribution": -0.14838820060443703,
-      "weight": 0.10869565217391305
-    },
-    {
-      "id": "sofr_obfr_spread",
-      "name": "SOFR-OBFR Spread",
-      "contribution": 0.15564637247525412,
-      "weight": 0.1739130434782609
+      "id": "bis_usd_credit_yoy",
+      "name": "BIS USD Credit YoY",
+      "contribution": -0.4317952215553802,
+      "weight": 1.0
     }
   ],
   "source_status": {
     "FRED": {
-      "available": true,
+      "available": false,
       "api_key_present": false,
       "mode": "public_csv",
-      "error": null,
-      "last_checked": "2026-12-18T01:52:16.268684"
+      "error": "Test fetch returned no data",
+      "last_checked": "2026-12-19T01:50:06.893920"
     },
     "NYFed": {
       "available": true,
       "error": null,
-      "last_checked": "2026-12-18T01:52:16.579773"
+      "last_checked": "2026-12-19T01:50:07.268343"
     },
     "BIS": {
       "available": true,
       "mode": "auto",
       "error": null,
-      "last_checked": "2026-12-18T01:52:17.476924"
+      "last_checked": "2026-12-19T01:50:08.168985"
     },
     "Premium": {
       "enabled": false,
@@ -114,44 +91,16 @@
         }
       },
       "any_available": false,
-      "last_checked": "2026-12-18T01:52:17.477008"
+      "last_checked": "2026-12-19T01:50:08.169063"
     }
   },
   "indicator_values": {
-    "sofr": 4.18,
-    "obfr": 4.13,
-    "sofr_obfr_spread": 0.04999999999999982,
-    "sofr_volatility_20d": 0.10444212701175692,
-    "sofr_change_5d": 0.2699999999999996,
-    "obfr_change_5d": 0.25,
-    "sofrvol": -3297.0,
-    "sofr30": 3.99556,
-    "sofr180": 3.81544,
-    "sofr30_minus_sofr": -0.19279999999999964,
     "bis_usd_credit_yoy": -8.092538400852911
   },
   "zscores": {
-    "sofr": 3.0,
-    "obfr": 3.0,
-    "sofr_obfr_spread": 0.8949666417327111,
-    "sofr_volatility_20d": 1.7613006188993372,
-    "sofr_change_5d": 3.0,
-    "obfr_change_5d": 3.0,
-    "sofrvol": -1.3651714455608206,
-    "sofr30": 2.4634249879988896,
-    "sofr180": 0.011573054120053657,
-    "sofr30_minus_sofr": -2.5657066921153873,
     "bis_usd_credit_yoy": -0.4317952215553802
   },
   "contributions": {
-    "sofr": 0.4565217391304349,
-    "obfr": 0.4565217391304349,
-    "sofr_obfr_spread": 0.15564637247525412,
-    "sofr_volatility_20d": 0.26802400722381226,
-    "sofr_change_5d": 0.26086956521739135,
-    "obfr_change_5d": 0.26086956521739135,
-    "sofrvol": -0.14838820060443703,
-    "sofr30_minus_sofr": -0.22310492974916413,
-    "bis_usd_credit_yoy": null
+    "bis_usd_credit_yoy": -0.4317952215553802
   }
 }
