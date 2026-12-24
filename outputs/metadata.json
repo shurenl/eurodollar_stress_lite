@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-23T02:59:50.344331",
-  "latest_date_in_data": "2026-12-21",
+  "generated_at": "2026-12-24T02:58:58.022077",
+  "latest_date_in_data": "2026-12-22",
   "source_status": {
     "FRED": {
       "available": true,
       "api_key_present": false,
       "mode": "public_csv",
       "error": null,
-      "last_checked": "2026-12-23T02:59:49.152426"
+      "last_checked": "2026-12-24T02:58:37.728657"
     },
     "NYFed": {
       "available": true,
       "error": null,
-      "last_checked": "2026-12-23T02:59:49.413753"
+      "last_checked": "2026-12-24T02:58:37.891501"
     },
     "BIS": {
-      "available": true,
+      "available": false,
       "mode": "auto",
-      "error": null,
-      "last_checked": "2026-12-23T02:59:50.159008"
+      "error": "Test fetch returned no data",
+      "last_checked": "2026-12-24T02:58:57.882845"
     },
     "Premium": {
       "enabled": false,
@@ -50,10 +50,12 @@
         }
       },
       "any_available": false,
-      "last_checked": "2026-12-23T02:59:50.159088"
+      "last_checked": "2026-12-24T02:58:57.882902"
     }
   },
-  "missing_indicators": [],
+  "missing_indicators": [
+    "bis_usd_credit_yoy"
+  ],
   "available_indicators": [
     "sofr",
     "obfr",
@@ -64,8 +66,7 @@
     "sofrvol",
     "sofr30",
     "sofr180",
-    "sofr30_minus_sofr",
-    "bis_usd_credit_yoy"
+    "sofr30_minus_sofr"
   ],
   "config_summary": {
     "version": "1.0.1",
@@ -76,6 +77,6 @@
     "error": null,
     "configured": true,
     "recipient": "shuren9712@gmail.com",
-    "timestamp": "2026-12-23T03:00:03.916434"
+    "timestamp": "2026-12-24T02:59:09.446964"
   }
 }

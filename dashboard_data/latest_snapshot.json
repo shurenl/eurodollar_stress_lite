@@ -1,5 +1,5 @@
 {
-  "current_score": 66.36908392435413,
+  "current_score": 64.7487085409286,
   "current_regime": {
     "id": "tight",
     "label": "Tight",
@@ -8,9 +8,9 @@
     "min": 60,
     "max": 75
   },
-  "latest_date": "2026-12-21",
-  "change_5d": -2.518869820458164,
-  "change_20d": 8.461514085066042,
+  "latest_date": "2026-12-22",
+  "change_5d": -7.410212274138573,
+  "change_20d": 7.714828727770346,
   "available_indicators": [
     "sofr",
     "obfr",
@@ -21,10 +21,11 @@
     "sofrvol",
     "sofr30",
     "sofr180",
-    "sofr30_minus_sofr",
+    "sofr30_minus_sofr"
+  ],
+  "missing_indicators": [
     "bis_usd_credit_yoy"
   ],
-  "missing_indicators": [],
   "top_stress_contributors": [
     {
       "id": "sofr",
@@ -41,7 +42,7 @@
     {
       "id": "sofr_volatility_20d",
       "name": "SOFR 20D Volatility",
-      "contribution": 0.31375660739166006,
+      "contribution": 0.31804777361524933,
       "weight": 0.1521739130434783
     }
   ],
@@ -49,19 +50,19 @@
     {
       "id": "sofr30_minus_sofr",
       "name": "30D Avg SOFR - SOFR",
-      "contribution": -0.1620711804474514,
+      "contribution": -0.1527856920645918,
       "weight": 0.08695652173913045
     },
     {
       "id": "sofrvol",
       "name": "SOFR Volume",
-      "contribution": -0.09650630280741924,
+      "contribution": -0.11432649876332868,
       "weight": 0.10869565217391305
     },
     {
-      "id": "obfr_change_5d",
-      "name": "OBFR 5D Change",
-      "contribution": -0.01724469348125235,
+      "id": "sofr_change_5d",
+      "name": "SOFR 5D Change",
+      "contribution": -0.0505268333532663,
       "weight": 0.08695652173913045
     }
   ],
@@ -71,18 +72,18 @@
       "api_key_present": false,
       "mode": "public_csv",
       "error": null,
-      "last_checked": "2026-12-23T02:59:49.152426"
+      "last_checked": "2026-12-24T02:58:37.728657"
     },
     "NYFed": {
       "available": true,
       "error": null,
-      "last_checked": "2026-12-23T02:59:49.413753"
+      "last_checked": "2026-12-24T02:58:37.891501"
     },
     "BIS": {
-      "available": true,
+      "available": false,
       "mode": "auto",
-      "error": null,
-      "last_checked": "2026-12-23T02:59:50.159008"
+      "error": "Test fetch returned no data",
+      "last_checked": "2026-12-24T02:58:57.882845"
     },
     "Premium": {
       "enabled": false,
@@ -114,44 +115,41 @@
         }
       },
       "any_available": false,
-      "last_checked": "2026-12-23T02:59:50.159088"
+      "last_checked": "2026-12-24T02:58:57.882902"
     }
   },
   "indicator_values": {
     "sofr": 4.17,
-    "obfr": 4.13,
-    "sofr_obfr_spread": 0.040000000000000036,
-    "sofr_volatility_20d": 0.1140821495331672,
-    "sofr_change_5d": 0.03000000000000025,
-    "obfr_change_5d": 0.0,
-    "sofrvol": -3234.0,
-    "sofr30": 4.03936,
-    "sofr180": 3.83122,
-    "sofr30_minus_sofr": -0.13900999999999986,
-    "bis_usd_credit_yoy": -8.092538400852911
+    "obfr": 4.14,
+    "sofr_obfr_spread": 0.03000000000000025,
+    "sofr_volatility_20d": 0.11439888663426928,
+    "sofr_change_5d": -0.03000000000000025,
+    "obfr_change_5d": 0.009999999999999787,
+    "sofrvol": -3255.0,
+    "sofr30": 4.04772,
+    "sofr180": 3.83423,
+    "sofr30_minus_sofr": -0.13063999999999965
   },
   "zscores": {
     "sofr": 3.0,
     "obfr": 3.0,
-    "sofr_obfr_spread": 0.6543886326207389,
-    "sofr_volatility_20d": 2.0618291342880513,
-    "sofr_change_5d": 0.304607790891349,
-    "obfr_change_5d": -0.19831397503440198,
-    "sofrvol": -0.8878579858282569,
-    "sofr30": 2.776802295881991,
-    "sofr180": 0.13583054107213494,
-    "sofr30_minus_sofr": -1.8638185751456906,
-    "bis_usd_credit_yoy": -0.4317952215553802
+    "sofr_obfr_spread": 0.39930575371033455,
+    "sofr_volatility_20d": 2.090028226614495,
+    "sofr_change_5d": -0.5810585835625623,
+    "obfr_change_5d": 0.004031088799539926,
+    "sofrvol": -1.0518037886226237,
+    "sofr30": 2.8153788005998877,
+    "sofr180": 0.16568143290823376,
+    "sofr30_minus_sofr": -1.7570354587428056
   },
   "contributions": {
     "sofr": 0.4565217391304349,
     "obfr": 0.4565217391304349,
-    "sofr_obfr_spread": 0.11380671871665025,
-    "sofr_volatility_20d": 0.31375660739166006,
-    "sofr_change_5d": 0.02648763399055209,
-    "obfr_change_5d": -0.01724469348125235,
-    "sofrvol": -0.09650630280741924,
-    "sofr30_minus_sofr": -0.1620711804474514,
-    "bis_usd_credit_yoy": null
+    "sofr_obfr_spread": 0.06944447890614515,
+    "sofr_volatility_20d": 0.31804777361524933,
+    "sofr_change_5d": -0.0505268333532663,
+    "obfr_change_5d": 0.00035052946082955884,
+    "sofrvol": -0.11432649876332868,
+    "sofr30_minus_sofr": -0.1527856920645918
   }
 }
