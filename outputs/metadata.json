@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-24T02:58:58.022077",
-  "latest_date_in_data": "2026-12-22",
+  "generated_at": "2026-12-25T02:51:37.491531",
+  "latest_date_in_data": "2026-12-23",
   "source_status": {
     "FRED": {
       "available": true,
       "api_key_present": false,
       "mode": "public_csv",
       "error": null,
-      "last_checked": "2026-12-24T02:58:37.728657"
+      "last_checked": "2026-12-25T02:51:12.778422"
     },
     "NYFed": {
       "available": true,
       "error": null,
-      "last_checked": "2026-12-24T02:58:37.891501"
+      "last_checked": "2026-12-25T02:51:13.119510"
     },
     "BIS": {
       "available": false,
       "mode": "auto",
       "error": "Test fetch returned no data",
-      "last_checked": "2026-12-24T02:58:57.882845"
+      "last_checked": "2026-12-25T02:51:37.268064"
     },
     "Premium": {
       "enabled": false,
@@ -50,7 +50,7 @@
         }
       },
       "any_available": false,
-      "last_checked": "2026-12-24T02:58:57.882902"
+      "last_checked": "2026-12-25T02:51:37.268135"
     }
   },
   "missing_indicators": [
@@ -77,6 +77,6 @@
     "error": null,
     "configured": true,
     "recipient": "shuren9712@gmail.com",
-    "timestamp": "2026-12-24T02:59:09.446964"
+    "timestamp": "2026-12-25T02:51:53.456555"
   }
 }
